@@ -2,5 +2,7 @@ pdfplumber
 python-docx
 transformers
 torch
+torchvision
+matplotlib
 scikit-learn
 sentence-transformers
