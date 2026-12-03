@@ -1,4 +1,4 @@
-# ---- Ayarlar ----
+
 VERI_KLASORU = "fer2013"
 EPOCH_SAYISI = 25
 BATCH_BOYUTU = 64
@@ -6,7 +6,7 @@ OGRENME_ORANI = 0.001
 DOGRULAMA_ORANI = 0.1          # eğitim verisinin %10'u doğrulama için ayrılır
 MODEL_DOSYASI = "duygu_cnn.pt"
 
-# ---- Kod ----
+
 import os
 import torch
 import torch.nn as nn
